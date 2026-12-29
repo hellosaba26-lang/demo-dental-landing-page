@@ -152,13 +152,12 @@ document.getElementById('book').addEventListener('submit', async function(e){
   } else {
 
   await fetch("https://adssaba.app.n8n.cloud/webhook/new-patient", {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-      "x-api-key": "saba-2026-secret"
-    },
-    body: JSON.stringify(data)
-  });
+  method: "POST",
+  headers: {
+    "Content-Type": "application/json"
+  },
+  body: JSON.stringify(data)
+});
 
   msg.textContent = "";
   form.reset();
