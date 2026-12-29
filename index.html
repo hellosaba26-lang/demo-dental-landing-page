@@ -150,11 +150,21 @@ document.getElementById('book').addEventListener('submit', async function(e){
     msg.textContent = "Something went wrong. Please try again.";
     console.log(error);
   } else {
-    msg.textContent = "";
-    form.reset();
-    modal.close();
-    done.showModal();
-    envelopeRain();
+
+  await fetch("YOUR_N8N_WEBHOOK_URL", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      "x-api-key": "saba-2026-secret"
+    },
+    body: JSON.stringify(data)
+  });
+
+  msg.textContent = "";
+  form.reset();
+  modal.close();
+  done.showModal();
+  envelopeRain();
   }
 });
 </script>
