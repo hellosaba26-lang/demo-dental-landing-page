@@ -151,7 +151,7 @@ document.getElementById('book').addEventListener('submit', async function(e){
     console.log(error);
   } else {
 
-  await fetch("https://adssaba.app.n8n.cloud/webhook/new-patient", {
+  fetch("https://adssaba.app.n8n.cloud/webhook/new-patient", {
   method: "POST",
   headers: {
     "Content-Type": "application/json"
